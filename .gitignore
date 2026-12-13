@@ -1,0 +1,7 @@
+.env
+client_secret*.json
+output/
+.cache/
+__pycache__/
+*.tmp
+.venv/
